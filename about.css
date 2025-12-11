@@ -1,0 +1,167 @@
+.about {
+  background-color: white;
+  padding: 80px 0;
+  min-height: 100vh;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--text-dark);
+}
+
+.about-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.profile-section {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.profile-image-container {
+  flex-shrink: 0;
+  width: 300px;
+  position: relative;
+}
+
+.profile-image-placeholder {
+  width: 100%;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  box-shadow: var(--shadow-hover);
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.profile-image-placeholder:hover {
+  transform: scale(1.02);
+}
+
+.profile-image-placeholder p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.profile-image-placeholder small {
+  display: block;
+  opacity: 0.9;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.upload-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.upload-btn:hover {
+  background-color: #ff5252;
+  transform: translateY(-2px);
+}
+
+.profile-image {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: var(--shadow-hover);
+}
+
+.profile-bio {
+  flex: 1;
+}
+
+.profile-name {
+  font-size: 2rem;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+.profile-title {
+  font-size: 1.1rem;
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.profile-description {
+  font-size: 1.05rem;
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.tag {
+  background-color: var(--light-bg);
+  color: var(--primary-color);
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 2px solid var(--primary-color);
+}
+
+
+@media (max-width: 768px) {
+  .profile-section {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .profile-image-container {
+    width: 100%;
+  }
+
+  .profile-image-placeholder,
+  .profile-image {
+    width: 100%;
+  }
+
+  .profile-name {
+    font-size: 1.5rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-name {
+    font-size: 1.2rem;
+  }
+
+  .skills-tags {
+    gap: 0.5rem;
+  }
+
+  .tag {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}

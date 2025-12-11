@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact AZAZM CRAFT - Get in touch for web development, design, and content creation projects">
+    <meta name="theme-color" content="#d4652f">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="AZAZM CRAFT">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23d4652f' width='192' height='192'/><text x='50%' y='50%' font-size='80' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='central'>AC</text></svg>">
+    <title>AZAMZ CRAFT - Contact</title>
+    <link rel="stylesheet" href="shared-styles.css">
+    <link rel="stylesheet" href="contact.css">
+    <!-- Added EmailJS library for form submission -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Azamz Craft</div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h1 class="section-title">Get In Touch</h1>
+            <p class="section-subtitle">Have a project in mind? Let's create something amazing together</p>
+            
+            <form class="contact-form" id="contactForm" action="mailto:hallirumadaniyyu@gmail.com">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="projectType" placeholder="Project Type">
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Tell me about your project..." maxlength="2000" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+                <div id="statusMessage" class="status-message"></div>
+            </form>
+
+            <div class="contact-info">
+                <h3>Connect With Me</h3>
+                <div class="social-links">
+                    <a href="https://x.com/MadaniyyuH?t=-QYowjvbNN8sbck1J74_vg&s=09" target="_blank" class="social-link">Twitter</a>
+                    <a href="https://www.instagram.com/almadney_halliru?igsh=MTY5ZnV1YWw1Nml2eg==" target="_blank" class="social-link">Instagram</a>
+                    <a href="https://www.facebook.com/profile.php?id=61555045480337" target="_blank" class="social-link">Facebook</a>
+                    <a href="https://wa.me/qr/VFKEJMMXAEKYD1" target="_blank" class="social-link">Whatsapp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 AZAMZ CRAFT. All rights reserved.</p>
+            <p>Crafted with passion for the creative community</p>
+        </div>
+    </footer>
+
+    <script src="shared-script.js"></script>
+    <script src="contact.js"></script>
+    <!-- Added service worker registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./service-worker.js')
+                    .then(registration => console.log('[PWA] Service Worker registered'))
+                    .catch(error => console.log('[PWA] Service Worker registration failed:', error));
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio projects - Web Development, Graphic Design, Content Creation">
+    <!-- Added PWA meta tags -->
+    <meta name="theme-color" content="#d4652f">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="AZAZM CRAFT">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23d4652f' width='192' height='192'/><text x='50%' y='50%' font-size='80' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='central'>AC</text></svg>">
+    <!-- End PWA meta tags -->
+    <title>AZAMZ CRAFT - Projects</title>
+    <link rel="stylesheet" href="shared-styles.css">
+    <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Azamz Craft</div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Projects Section -->
+    <section class="projects">
+        <div class="container">
+            <h1 class="section-title">Featured Projects</h1>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="design">Graphic Design</button>
+                <button class="filter-btn" data-filter="content">Content</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Web Dev Projects -->
+                <div class="project-card" data-category="web">
+                    <!-- Added web development image -->
+                    <img src="images/Website2.png" class="project-image-img" alt="E-Commerce Platform - Web Development">
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A fully responsive online store with product filtering, shopping cart, and secure checkout</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <img src="images/azazm-craft-logo-full-ligh.png" class="project-image-img" alt="E-Commerce Platform - Web Development">
+
+                    <div class="project-info">
+                        <h3>Portfolio Website</h3>
+                        <p>Modern, interactive portfolio site with smooth animations and contact form integration</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                     <img src="images/01.jpg" class="project-image-img" alt="E-Commerce Platform - Web Development">
+                    <div class="project-info">
+                        <h3>Task Management App</h3>
+                        <p>Interactive web app for organizing and tracking daily tasks with local storage</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design Projects -->
+                <div class="project-card" data-category="design">
+                    <!-- Added brand design image -->
+                    <img src="images/brand-design.jpg" class="project-image-img" alt="Brand Identity - Graphic Design">
+                    <div class="project-info">
+                        <h3>Brand Identity</h3>
+                        <p>Complete brand package including logo, color palette, and design guidelines</p>
+                        <div class="project-tags">
+                            <span>Branding</span>
+                            <span>Logo Design</span>
+                            <span>Color Theory</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="design">
+                    <!-- Added graphic design image -->
+                    <img src="images/social2.jpg" class="project-image-img" alt="Social Media Campaign - Design">
+                    <div class="project-info">
+                        <h3>Social Media Campaign</h3>
+                        <p>Eye-catching designs for Instagram, Facebook, and TikTok marketing campaigns</p>
+                        <div class="project-tags">
+                            <span>Social Design</span>
+                            <span>Visual Content</span>
+                            <span>Marketing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="design">
+                    <img src="images/graphic-design-brand-identit.jpg" class="project-image-img" alt="E-Commerce Platform - Web Development">
+                    <div class="project-info">
+                        <h3>UI/UX Design System</h3>
+                        <p>Comprehensive design system with components, typography, and accessibility guidelines</p>
+                        <div class="project-tags">
+                            <span>UI Design</span>
+                            <span>UX Design</span>
+                            <span>Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Projects -->
+                <div class="project-card" data-category="content">
+                    <!-- Added content creation image -->
+                    <img src="images/content-creation.jpg" class="project-image-img" alt="YouTube Channel Branding - Content Creation">
+                    <div class="project-info">
+                        <h3>YouTube Channel Branding</h3>
+                        <p>Custom thumbnails, banners, and video editing for growing YouTube presence</p>
+                        <div class="project-tags">
+                            <span>Content Creation</span>
+                            <span>Branding</span>
+                            <span>Video Editing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="content">
+                     <img src="images/Graphic2.jpg" class="project-image-img" alt="E-Commerce Platform - Web Development">
+                    <div class="project-info">
+                        <h3>Digital Content Strategy</h3>
+                        <p>Strategic content planning and creation across multiple social media platforms</p>
+                        <div class="project-tags">
+                            <span>Strategy</span>
+                            <span>Content Creation</span>
+                            <span>Analytics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="content">
+                     <img src="images/web-development.jpg" class="project-image-img" alt="E-Commerce Platform - Web Development">
+                    <div class="project-info">
+                        <h3>Influencer Collaborations</h3>
+                        <p>Partnerships and sponsored content with brands and fellow creators</p>
+                        <div class="project-tags">
+                            <span>Influencer</span>
+                            <span>Partnerships</span>
+                            <span>Marketing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 AZAMZ CRAFT. All rights reserved.</p>
+            <p>Crafted with passion for the creative community</p>
+        </div>
+    </footer>
+
+    <script src="shared-script.js"></script>
+    <script src="projects.js"></script>
+    <!-- Added service worker registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./service-worker.js')
+                    .then(registration => console.log('[PWA] Service Worker registered'))
+                    .catch(error => console.log('[PWA] Service Worker registration failed:', error));
+            });
+        }
+    </script>
+</body>
+</html>
